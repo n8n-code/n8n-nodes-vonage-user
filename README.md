@@ -55,7 +55,7 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Default | GET Get account users data by account ID, GET Get user data by account ID and user ID |
+| Default | Get account users data by account id, Get user data by account id and user id |
 
 ---
 

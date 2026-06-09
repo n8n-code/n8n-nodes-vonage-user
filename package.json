@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-vonage-user",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vonage Business Cloud User API enables you to retrieve information about users",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-vonage-user",
